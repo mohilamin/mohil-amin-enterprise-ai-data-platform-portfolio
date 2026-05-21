@@ -168,6 +168,6 @@ Future enhancements could integrate Snowflake, Databricks, Kafka, Airflow, dbt, 
 
 ## Contact / Profile
 
-- LinkedIn: [add link]
+- LinkedIn: (https://www.linkedin.com/in/mohilamin9)
 - GitHub: https://github.com/mohilamin
-- Email: [optional placeholder]
+
